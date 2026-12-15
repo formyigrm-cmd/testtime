@@ -1,4 +1,4 @@
-name: Extract GM Game
+name: Extract GM Game 
 
 on:
   push:
